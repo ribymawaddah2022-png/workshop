@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pendaftaran Workshop Desain Web</title>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="pendaftaran.html">Pendaftaran</a> |
+        <a href="kontak.html">Kontak Panitia</a>
+    </nav>
+
+    <hr>
+
+    <main>
+        <h2>Formulir Pendaftaran Workshop Desain Web</h2>
+
+        <form action="terdaptar.html">
+            <fieldset>
+                <legend>Data Diri</legend>
+                <p>
+                    <label for="nama">Nama Lengkap:</label><br>
+                    <input type="text" id="nama" name="nama_lengkap">
+                </p>
+                <p>
+                    <label for="nim">NIM:</label><br>
+                    <input type="text" id="nim" name="nim">
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+                <p>
+                    <label for="telepon">Nomor Telepon:</label><br>
+                    <input type="tel" id="telepon" name="nomor_telepon">
+                </p>
+            </fieldset>
+            <br>
+
+            <fieldset>
+                <legend>Jenis Workshop</legend>
+
+                <input type="radio" id="html" name="jenis_workshop" value="Dasar HTML">
+                <label for="html">Dasar HTML</label><br>
+                <input type="radio" id="css" name="jenis_workshop" value="CSS Lanjutan">
+                <label for="css">CSS Lanjutan</label>
+
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Minat Tambahan</legend>
+
+                <input type="checkbox" id="js" name="minat" value="Javascript">
+                <label for="js">Javascript</label><br>
+                <input type="checkbox" id="uiux" name="minat" value="UI/UX">
+                <label for="uiux">UI/UX</label><br>
+                <input type="checkbox" id="bootstrap" name="minat" value="Bootstrap">
+                <label for="bootstrap">Bootstrap</label>
+
+            </fieldset>
+
+            <br>
+            <label for="prodi">Program Studi:</label><br>
+            <select id="prodi" name="program_studi">
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Manajemen">Manajemen</option>
+            </select>
+
+            <br>
+            <br>
+            <label for="tanggal">Tanggal Kehadiran:</label><br>
+            <input type="date" id="tanggal" name="tanggal_kehadiran">
+            <br>
+            <br>
+            <input type="submit" value="Daftar">
+            <input type="reset" value="Reset">
+
+        </form>
+    </main>
+
+</body>
+
+</html>
